@@ -9,7 +9,7 @@ def celsius_a_fahrenheit(celsius):
 
 def main():
     celsius = float(sys.argv[1])
-    print(f"{celsius} °C = {celsius_a_fahrenheit(celsius)} °F")
+    print(f"{celsius} °C = {celsius_a_fahrenheit(celsius):.1f} °F")
 
 
 if __name__ == "__main__":
