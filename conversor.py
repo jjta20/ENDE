@@ -13,8 +13,9 @@ def celsius_a_kelvin(celsius):
 
 def main():
     celsius = float(sys.argv[1])
-    print(f"{celsius} °C = {celsius_a_fahrenheit(celsius):.1f} °F")
-    print(f"{celsius} °C = {celsius_a_kelvin(celsius):.2f} K")
+    print(f"{celsius} °C equivalen a:")
+    print(f"  {celsius_a_fahrenheit(celsius):.1f} °F")
+    print(f"  {celsius_a_kelvin(celsius):.2f} K")
 
 
 if __name__ == "__main__":
