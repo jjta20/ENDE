@@ -7,9 +7,14 @@ def celsius_a_fahrenheit(celsius):
     return celsius * 9 / 5 + 32
 
 
+def celsius_a_kelvin(celsius):
+    return celsius + 273.15
+
+
 def main():
     celsius = float(sys.argv[1])
     print(f"{celsius} °C = {celsius_a_fahrenheit(celsius):.1f} °F")
+    print(f"{celsius} °C = {celsius_a_kelvin(celsius):.2f} K")
 
 
 if __name__ == "__main__":
