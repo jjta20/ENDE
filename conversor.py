@@ -1,4 +1,4 @@
-"""Convierte una temperatura de grados Celsius a Fahrenheit."""
+"""Convierte una temperatura en grados Celsius a Fahrenheit y a Kelvin."""
 
 import sys
 
